@@ -16,5 +16,5 @@ chmod +x ./run.sh
 Open a command line/terminal to the IZOS folder, and type:<br>
 ```sh
 python ./kernel.py
-```<br>
+```
 ## Continue to the next page
