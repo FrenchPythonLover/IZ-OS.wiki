@@ -35,8 +35,8 @@ Example use:<br>
 ## lsbin
 This only command can list all the programs on your system, as an alternative to <br>
 `cd ./usr/bin/` and then `ls`<br>
-## cd
-Simple program to change directory
+## cd
+Simple program to change directory<br>
 ## hello
 This program is called HelloPy
 It features some options to get info about the system.
