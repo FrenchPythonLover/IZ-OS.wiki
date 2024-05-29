@@ -1,5 +1,5 @@
 # Get started !
-## Download IZOS
+# Download IZOS
 The first step for using IZOS is to download it *duh* <br>
 Head over to the [latest release](https://github.com/FrenchPythonLover/IZ-OS/releases/latest) and download the ZIP.<br>
 After that, extract the zip file, and go to the folder containing `kernel.py` file.(This is the main file of IZOS).<br>
@@ -16,4 +16,6 @@ Open a command line/terminal to the IZOS folder, and type:<br>
 ```sh
 python3 ./kernel.py
 ```
-## Continue to the next page
+# Installing the right packages
+After everything is setup, launch IZOS and execute the following:
+`pm installbase`
