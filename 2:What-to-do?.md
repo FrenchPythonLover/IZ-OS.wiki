@@ -20,7 +20,7 @@ example use:<br>
 `Output: bin
 lib
 data`<br>
-## echo
+## echo
 This allows the terminal to print any arguments the user submits
 ## cls/clear
 This clears the terminal window<br>
