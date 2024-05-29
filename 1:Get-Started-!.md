@@ -9,12 +9,11 @@ Double click on the `run.bat` file.
 ### For linux
 Open a terminal to the IZOS folder, and execute these commands: <br>
 ```sh
-chmod +x ./run.sh
 ./run.sh
 ```
 ### Universal
 Open a command line/terminal to the IZOS folder, and type:<br>
 ```sh
-python ./kernel.py
+python3 ./kernel.py
 ```
 ## Continue to the next page
