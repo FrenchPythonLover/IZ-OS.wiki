@@ -1,6 +1,7 @@
 # API Docs:`base` library
 This is a lib containing useful info about IZOS:
 ```
+data (./usr/lib/data): A file containing the active directory of IZOS, do not try things with it, as it would mess up with the active session.Therefore, a simple reboot solve the problem.
 float: version:The IZOS version
 function: klog(text):print text as the kernel was logging.
 string: user:username
