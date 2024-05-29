@@ -3,6 +3,8 @@ For the moment, this is a very basic system. You have nothing installed on it ex
 The available commands are:<br>
 ```
 ls
+echo 
+cd
 cls/clear
 pm
 delbin
@@ -18,6 +20,8 @@ example use:<br>
 `Output: bin
 lib
 data`
+## echo
+This allows the terminal to print any arguments the user submits
 ## cls/clear
 This clears the terminal window<br>
 ## pm
