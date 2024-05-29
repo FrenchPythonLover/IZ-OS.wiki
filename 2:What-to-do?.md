@@ -1,11 +1,12 @@
 # What can we do?
-For the moment, this is a very basic system.<br>
+For the moment, this is a very basic system. You have nothing installed on it except base utilities<br>
 The available commands are:<br>
 ```
 ls
 cls/clear
 pm
 delbin
+lsbin
 hello
 ```
 so i'm going to explain what each command do.
@@ -14,7 +15,9 @@ This command list directories.<br>
 **WARNING: unlike most OSes and due to python limitations, the root folder isn't `/`! It's `./` ! Keep that in mind before executing any command !**<br>
 example use:<br>
 `input: ls ./usr/`</br>
-`Output: ['bin', 'lib']`
+`Output: bin
+lib
+data`
 ## cls/clear
 This clears the terminal window<br>
 ## pm
@@ -29,6 +32,12 @@ This progam deletes a previously installed package.<br>
 Example use:<br>
 `delbin test`<br>
 **pm and delbin are protected from deleting !**
+## lsbin
+This only command can list all the programs on your system, as an alternative to <br>
+̀cd ./usr/bin/
+ls`
+## cd
+Simple program to change directory
 ## hello
 This program is called HelloPy
 It features some options to get info about the system.
