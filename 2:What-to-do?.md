@@ -19,7 +19,7 @@ example use:<br>
 `input: ls ./usr/`</br>
 `Output: bin
 lib
-data`
+data`<br>
 ## echo
 This allows the terminal to print any arguments the user submits
 ## cls/clear
