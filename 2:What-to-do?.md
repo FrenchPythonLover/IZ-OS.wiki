@@ -34,8 +34,7 @@ Example use:<br>
 **pm and delbin are protected from deleting !**
 ## lsbin
 This only command can list all the programs on your system, as an alternative to <br>
-`cd ./usr/bin/`<br>
-`ls`<br>
+`cd ./usr/bin/` and then `ls`<br>
 ## cd
 Simple program to change directory
 ## hello
